@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="theme-color" content="#0ea5e9" media="(prefers-color-scheme: light)"/>
+  <meta name="theme-color" content="#38bdf8" media="(prefers-color-scheme: dark)"/>
+  <link rel="manifest" href="/site.webmanifest"/>
+  <title>Privacy Policy – Imgice</title>
+  <meta name="description" content="Imgice's privacy policy. Learn how we handle your data — spoiler: we don't collect any."/>
+  <link rel="canonical" href="https://imgice.com/privacy.html"/>
+  <meta property="og:type"        content="website"/>
+  <meta property="og:title"       content="Privacy Policy — Imgice"/>
+  <meta property="og:description" content="Imgice processes all images locally in your browser. No data is ever uploaded or stored."/>
+  <meta property="og:url"         content="https://imgice.com/privacy.html"/>
+  <meta property="og:site_name"   content="Imgice"/>
+  <meta property="og:image"       content="https://imgice.com/og-image.svg"/>
+  <meta name="twitter:card"       content="summary_large_image"/>
+  <meta name="twitter:image"      content="https://imgice.com/og-image.svg"/>
+  <meta name="twitter:card"        content="summary"/>
+  <meta name="twitter:title"       content="Privacy Policy — Imgice"/>
+  <meta name="twitter:description" content="Imgice processes all images locally in your browser. No data is ever uploaded or stored."/>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;0,900;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+    :root {
+      --bg:#f0ede8; --bg2:#e5e1da; --surface:#faf8f5; --border:#d6d0c6; --border2:#c4bdb0;
+      --accent:#0ea5e9; --accent-lt:#e0f2fe; --accent-dk:#0284c7;
+      --text:#141210; --text2:#38342f; --muted:#7a7570;
+      --radius:12px; --radius-lg:18px;
+      --shadow-sm:0 1px 3px rgba(0,0,0,0.07),0 1px 2px rgba(0,0,0,0.04);
+      --shadow:0 4px 16px rgba(0,0,0,0.08),0 1px 3px rgba(0,0,0,0.04);
+      --transition:0.2s cubic-bezier(0.4,0,0.2,1);
+    }
+    [data-theme="dark"] {
+      --bg:#18160f; --bg2:#231f17; --surface:#2c2820; --border:#3d3830; --border2:#4e4840;
+      --accent:#38bdf8; --accent-lt:#0c4a6e; --accent-dk:#7dd3fc;
+      --text:#f5f2ec; --text2:#ccc6bc; --muted:#8a8478;
+      --shadow-sm:0 1px 3px rgba(0,0,0,0.3); --shadow:0 4px 16px rgba(0,0,0,0.35);
+    }
+    body { font-family:'Outfit',sans-serif; background:var(--bg); color:var(--text); min-height:100vh; transition:background var(--transition),color var(--transition); line-height:1.7; }
+    .container { max-width:1100px; margin:0 auto; padding:0 28px; }
+
+    /* Header */
+    .site-header { padding:20px 0; border-bottom:1px solid var(--border); background:var(--surface); position:sticky; top:0; z-index:100; box-shadow:var(--shadow-sm); transition:background var(--transition),border-color var(--transition); }
+    .header-inner { display:flex; align-items:center; justify-content:space-between; }
+    .logo-wrap { display:flex; align-items:center; gap:11px; text-decoration:none; }
+    .logo-icon { width:38px; height:38px; flex-shrink:0; }
+    .logo-text { display:flex; flex-direction:column; line-height:1; }
+    .logo-name { font-family:'Fraunces',serif; font-weight:700; font-size:1.35rem; letter-spacing:-0.03em; color:var(--text); }
+    .logo-name span { color:var(--accent); }
+    .logo-tagline { font-size:0.65rem; font-weight:500; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); margin-top:2px; }
+    .header-actions { display:flex; align-items:center; gap:10px; }
+    .btn-theme { width:36px; height:36px; background:var(--bg2); border:1px solid var(--border); border-radius:10px; cursor:pointer; display:flex; align-items:center; justify-content:center; font-size:1rem; transition:all var(--transition); color:var(--text2); }
+    .btn-theme:hover { border-color:var(--accent); background:var(--accent-lt); }
+    .btn-home { display:inline-flex; align-items:center; gap:6px; font-size:0.82rem; font-weight:600; color:var(--accent); background:var(--accent-lt); border:1px solid var(--accent); padding:6px 14px; border-radius:100px; text-decoration:none; transition:all var(--transition); }
+    .btn-home:hover { background:var(--accent); color:#fff; }
+
+    /* Page layout */
+    .page-hero { padding:48px 0 36px; animation:rise 0.5s ease both; }
+    @keyframes rise { from{opacity:0;transform:translateY(18px)} to{opacity:1;transform:translateY(0)} }
+    .page-label { font-size:0.7rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent); margin-bottom:10px; }
+    .page-title { font-family:'Fraunces',serif; font-weight:900; font-size:clamp(2rem,5vw,3rem); letter-spacing:-0.03em; color:var(--text); margin-bottom:12px; }
+    .page-meta { font-size:0.82rem; color:var(--muted); }
+
+    /* Content */
+    .content-card { background:var(--surface); border:1.5px solid var(--border); border-radius:var(--radius-lg); padding:36px 40px; box-shadow:var(--shadow-sm); margin-bottom:24px; animation:rise 0.5s 0.1s ease both; }
+    @media(max-width:580px){ .content-card { padding:24px 20px; } }
+
+    .content-card h2 { font-family:'Fraunces',serif; font-weight:700; font-size:1.15rem; color:var(--text); margin:28px 0 10px; padding-bottom:8px; border-bottom:1px solid var(--border); }
+    .content-card h2:first-child { margin-top:0; }
+    .content-card p { font-size:0.92rem; color:var(--text2); margin-bottom:14px; line-height:1.75; }
+    .content-card ul { margin:0 0 14px 0; padding-left:0; list-style:none; }
+    .content-card ul li { font-size:0.92rem; color:var(--text2); padding:5px 0 5px 20px; position:relative; line-height:1.65; }
+    .content-card ul li::before { content:'→'; position:absolute; left:0; color:var(--accent); font-weight:600; }
+    .content-card a { color:var(--accent); text-decoration:none; border-bottom:1px solid var(--accent-lt); transition:border-color var(--transition); }
+    .content-card a:hover { border-color:var(--accent); }
+
+    .highlight-box { background:var(--accent-lt); border:1.5px solid var(--accent); border-radius:var(--radius); padding:18px 20px; margin:20px 0; display:flex; gap:12px; align-items:flex-start; }
+    .highlight-box .icon { font-size:1.3rem; flex-shrink:0; margin-top:1px; }
+    .highlight-box p { font-size:0.88rem; color:var(--accent-dk); margin:0; font-weight:500; line-height:1.6; }
+    [data-theme="dark"] .highlight-box p { color:var(--accent-dk); }
+
+    /* Footer */
+    .site-footer { border-top:1px solid var(--border); padding:32px 0; margin-top:48px; background:var(--surface); }
+    .footer-inner { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; }
+    .footer-logo { font-family:'Fraunces',serif; font-weight:700; font-size:1.1rem; color:var(--text); }
+    .footer-logo span { color:var(--accent); }
+    .footer-links { display:flex; gap:18px; flex-wrap:wrap; }
+    .footer-links a { font-size:0.82rem; color:var(--muted); text-decoration:none; transition:color var(--transition); }
+    .footer-links a:hover { color:var(--accent); }
+    .footer-note { width:100%; font-size:0.74rem; color:var(--muted); text-align:center; padding-top:16px; border-top:1px solid var(--border); margin-top:8px; }
+
+    /* ── DESKTOP (1024px+) ── */
+    @media (min-width: 1024px) {
+      .container { max-width: 1100px; padding: 0 40px; }
+      .page-hero { padding: 72px 0 48px; }
+      .page-title { font-size: 3.2rem; }
+      .page-sub { font-size: 1.1rem; max-width: 580px; }
+      .content-card { padding: 48px 52px; font-size: 1rem; }
+      .content-card h2 { font-size: 1.3rem; }
+      .footer-links { gap: 28px; }
+      .footer-links a { font-size: 0.88rem; }
+    }
+
+    /* ── TABLET (640px – 1023px) ── */
+    @media (min-width: 640px) and (max-width: 1023px) {
+      .container { max-width: 860px; padding: 0 32px; }
+      .page-hero { padding: 52px 0 40px; }
+      .page-title { font-size: 2.4rem; }
+      .content-card { padding: 32px 36px; }
+    }
+
+    /* ── MOBILE (max 639px) ── */
+    @media (max-width: 639px) {
+      .page-hero { padding: 36px 0 28px; }
+      .page-title { font-size: 1.9rem; }
+      .content-card { padding: 22px 18px; }
+      .footer-inner { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .footer-links { flex-wrap: wrap; gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <div class="header-inner">
+      <a class="logo-wrap" href="index.html">
+        <svg class="logo-icon" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="38" height="38" rx="10" fill="#0ea5e9"/>
+          <rect x="8" y="22" width="22" height="7" rx="2.5" fill="white" opacity="0.95"/>
+          <path d="M8 22 L14 16 L24 16 L30 22 Z" fill="white" opacity="0.95"/>
+          <rect x="13" y="14" width="12" height="4" rx="1.5" fill="white"/>
+          <circle cx="27" cy="11" r="1.5" fill="#fcd34d"/>
+          <circle cx="30" cy="14" r="1" fill="#fcd34d" opacity="0.8"/>
+          <circle cx="25" cy="8" r="1" fill="#fcd34d" opacity="0.6"/>
+        </svg>
+        <div class="logo-text">
+          <span class="logo-name">Img<span>ice</span></span>
+          <span class="logo-tagline">Image Tools</span>
+        </div>
+      </a>
+      <div class="header-actions">
+        <a class="btn-home" href="index.html">← Back to App</a>
+        <button class="btn-theme" onclick="toggleTheme()" id="theme-btn" title="Toggle theme">🌙</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="container">
+  <div class="page-hero">
+    <div class="page-label">Legal</div>
+    <h1 class="page-title">Privacy Policy</h1>
+    <p class="page-meta">Last updated: January 1, 2026 &nbsp;·&nbsp; Effective immediately</p>
+  </div>
+
+  <div class="content-card">
+
+    <div class="highlight-box">
+      <span class="icon">🔒</span>
+      <p><strong>Short version:</strong> Imgice processes all images directly in your browser. We never upload, store, or transmit your files to any server. We do not collect personally identifiable information.</p>
+    </div>
+
+    <h2>1. Who We Are</h2>
+    <p>Imgice ("we", "us", "our") is a free browser-based image tool available at imgice.com. We provide image conversion, compression, and resizing services entirely within your web browser.</p>
+
+    <h2>2. Information We Do Not Collect</h2>
+    <p>We want to be crystal clear about this:</p>
+    <ul>
+      <li>We do <strong>not</strong> upload your images to any server</li>
+      <li>We do <strong>not</strong> store any images you process</li>
+      <li>We do <strong>not</strong> collect your name, email, or any personal details</li>
+      <li>We do <strong>not</strong> require you to create an account</li>
+      <li>We do <strong>not</strong> sell your data to third parties</li>
+    </ul>
+
+    <h2>3. How Image Processing Works</h2>
+    <p>All image processing on Imgice happens entirely within your browser using standard web technologies (HTML5 Canvas API and JavaScript). When you select an image, it is read locally by your browser — it is never sent to our servers or any external server. Once you close the browser tab, all image data is automatically cleared from memory.</p>
+
+    <h2>4. Automatically Collected Information</h2>
+    <p>Like most websites, our hosting provider (Netlify) may automatically collect basic, non-personal technical information including:</p>
+    <ul>
+      <li>Your browser type and version</li>
+      <li>Your operating system</li>
+      <li>Pages you visit on our site</li>
+      <li>Date and time of your visit</li>
+      <li>Referring URL</li>
+      <li>Approximate geographic region (country/city level, based on IP)</li>
+    </ul>
+    <p>This information is used solely for maintaining site performance and security, and is governed by Netlify's own privacy policy.</p>
+
+    <h2>5. Cookies & Local Storage</h2>
+    <p>Imgice uses your browser's <strong>localStorage</strong> only to remember your theme preference (light or dark mode) and a local count of images you have processed. This data never leaves your device and is not accessible to us. No tracking cookies are used by Imgice itself.</p>
+
+    <h2>6. Third-Party Advertising (Google AdSense)</h2>
+    <p>Imgice displays advertisements served by Google AdSense to keep the service free. Google AdSense may use cookies and similar technologies to serve ads based on your browsing history. Google's advertising practices are governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+    <p>You can opt out of personalised advertising by visiting <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google's Ads Settings</a> or by using a browser extension that blocks tracking.</p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>Imgice does not knowingly collect any information from children under the age of 13. If you are under 13, please do not use this service without parental supervision.</p>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated revision date. We encourage you to review this page periodically.</p>
+
+    <h2>9. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy, please visit our <a href="contact.html">Contact page</a> and send us a message. We will respond as soon as possible.</p>
+
+  </div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-logo">Img<span>ice</span></div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="disclaimer.html">Disclaimer</a>
+      </div>
+    </div>
+    <div class="footer-note">© 2026 Imgice · All image processing is 100% client-side. No data stored or transmitted.</div>
+  </div>
+</footer>
+
+<script>
+  const t = localStorage.getItem('imgice_theme') || 'light';
+  document.documentElement.setAttribute('data-theme', t);
+  document.getElementById('theme-btn').textContent = t === 'light' ? '🌙' : '☀️';
+  function toggleTheme() {
+    const c = document.documentElement.getAttribute('data-theme');
+    const n = c === 'light' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', n);
+    document.getElementById('theme-btn').textContent = n === 'light' ? '🌙' : '☀️';
+    localStorage.setItem('imgice_theme', n);
+  }
+</script>
+</body>
+</html>
